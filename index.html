@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pam Realty 254 — property, hospitality and interiors in Nairobi and surrounding areas.">
+  <meta name="theme-color" content="#202923">
+  <title>Pam Realty 254 | Spaces. Living. Possibilities.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">PROPERTY · HOSPITALITY · INTERIORS <span>Serving Nairobi and surrounding areas</span></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Pam Realty 254 home">
+      <span class="brand-mark">P</span>
+      <span class="brand-name">PAM <b>REALTY 254</b><small>SPACES. LIVING. POSSIBILITIES.</small></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="properties.html">Properties</a>
+      <a href="#services">Our Services</a>
+      <a href="#interiors">Interiors</a>
+      <a href="#about">About</a>
+      <a class="nav-contact" href="#contact">Get in touch <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content page-wrap">
+        <p class="eyebrow light">A MORE CONSIDERED WAY TO FIND YOUR SPACE</p>
+        <h1>Find a place<br>to <em>belong.</em></h1>
+        <p class="hero-copy">Exceptional spaces, considered living and property solutions — thoughtfully brought together by Pam Realty 254.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#discover">Explore properties <span>↗</span></a>
+          <a class="text-link light-link" href="#services">Discover what we do <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-note"><span>01</span> PROPERTY · HOSPITALITY · INTERIORS</div>
+    </section>
+
+    <section class="search-section page-wrap" id="discover">
+      <div class="search-heading">
+        <div><p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p><h2>Find the right <em>space.</em></h2></div>
+        <p>From short stays to long-term homes and investment opportunities.</p>
+      </div>
+      <form class="property-search" id="propertySearch">
+        <label>I'm looking for
+          <select id="searchType">
+            <option value="all">All properties</option>
+            <option value="stay">A short stay</option>
+            <option value="rent">A rental</option>
+            <option value="sale">A property to buy</option>
+          </select>
+        </label>
+        <label>Preferred location
+          <select id="searchLocation">
+            <option value="all">All locations</option>
+            <option value="nairobi">Nairobi</option>
+            <option value="kiambu">Kiambu</option>
+            <option value="ruiru">Ruiru</option>
+            <option value="other">Other nearby areas</option>
+          </select>
+        </label>
+        <button class="button button-dark" type="submit">Explore listings <span>↗</span></button>
+      </form>
+      <p class="search-feedback" id="searchFeedback" aria-live="polite"></p>
+    </section>
+
+    <section class="services-section section-pad" id="services">
+      <div class="page-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">WHAT WE DO</p><h2>Property, with a <em>personal touch.</em></h2></div>
+          <p>One considered destination for finding, experiencing and managing property.</p>
+        </div>
+        <div class="service-grid">
+          <a class="service-card service-large" href="bnb.html">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=85" alt="Refined contemporary apartment interior">
+            <span class="service-number">01 / HOSPITALITY</span><span class="service-info"><b>BnB & short stays</b><i>Explore stays ↗</i></span>
+          </a>
+          <a class="service-card" href="properties.html?type=studio">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85" alt="Modern studio living space">
+            <span class="service-number">02 / STAYS</span><span class="service-info"><b>Studios</b><i>Explore studios ↗</i></span>
+          </a>
+          <a class="service-card" href="rentals.html">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Modern residential property">
+            <span class="service-number">03 / RESIDENTIAL</span><span class="service-info"><b>Property rentals</b><i>Find a rental ↗</i></span>
+          </a>
+          <a class="service-card" href="properties.html?type=sale">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=85" alt="Contemporary luxury home exterior">
+            <span class="service-number">04 / OWNERSHIP</span><span class="service-info"><b>Houses for sale</b><i>View properties ↗</i></span>
+          </a>
+          <a class="service-card service-wide" href="interior-design.html">
+            <img src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1100&q=85" alt="Warm contemporary interior design">
+            <span class="service-number">05 / DESIGN</span><span class="service-info"><b>Interior design</b><i>Discover our approach ↗</i></span>
+          </a>
+          <a class="service-card" href="property-management.html">
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Beautifully maintained modern home">
+            <span class="service-number">06 / MANAGEMENT</span><span class="service-info"><b>Property management</b><i>Work with us ↗</i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-section section-pad" id="featured">
+      <div class="page-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">A FEW PLACES TO INSPIRE YOU</p><h2>Featured <em>properties.</em></h2></div>
+          <a class="text-link" href="properties.html">View all properties <span>→</span></a>
+        </div>
+        <div class="property-grid">
+          <article class="property-card">
+            <a class="property-image" href="property-details.html"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Bright contemporary apartment"><span class="property-tag">SHORT STAY</span></a>
+            <div class="property-meta"><span>Nairobi · Westlands</span><span>01 / 03</span></div>
+            <h3>Contemporary city residence</h3><p class="property-detail">1 bedroom · Furnished · City views</p>
+            <div class="property-bottom"><span class="price">Enquire for rates</span><a href="#contact" aria-label="Enquire about contemporary city residence">↗</a></div>
+          </article>
+          <article class="property-card">
+            <a class="property-image" href="property-details.html"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=85" alt="Minimalist modern home interior"><span class="property-tag">FOR RENT</span></a>
+            <div class="property-meta"><span>Kiambu · Ruiru</span><span>02 / 03</span></div>
+            <h3>Quiet modern family home</h3><p class="property-detail">3 bedrooms · Garden · Parking</p>
+            <div class="property-bottom"><span class="price">Enquire for price</span><a href="#contact" aria-label="Enquire about quiet modern family home">↗</a></div>
+          </article>
+          <article class="property-card">
+            <a class="property-image" href="property-details.html"><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1000&q=85" alt="Modern detached house exterior"><span class="property-tag">FOR SALE</span></a>
+            <div class="property-meta"><span>Nairobi · Karen</span><span>03 / 03</span></div>
+            <h3>Modern architectural residence</h3><p class="property-detail">4 bedrooms · Ensuite · Landscaped grounds</p>
+            <div class="property-bottom"><span class="price">Enquire for price</span><a href="#contact" aria-label="Enquire about modern architectural residence">↗</a></div>
+          </article>
+        </div>
+        <p class="demo-note">Visual concept only: property examples, locations and descriptions are placeholders, not confirmed listings.</p>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="page-wrap about-grid">
+        <div class="about-visual"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85" alt="Sunlit, carefully styled living room"><span>SPACES THAT FEEL LIKE YOURS.</span></div>
+        <div class="about-copy"><p class="eyebrow">THE PAM REALTY APPROACH</p><h2>More than property.<br><em>A better way to live.</em></h2><p>We bring property, hospitality and interiors together to make every step feel considered — whether you're finding a place to stay, searching for a home or looking after an investment.</p><p>Our focus is on thoughtful spaces, clear guidance and service built around people.</p><a class="button button-dark" href="about.html">Get to know us <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="interiors-section section-pad" id="interiors">
+      <div class="page-wrap interiors-grid">
+        <div><p class="eyebrow">THOUGHTFUL BY DESIGN</p><h2>Interiors that make<br>everyday feel <em>special.</em></h2><p>Explore considered spaces, tailored styling and design ideas that bring comfort, character and function together.</p><a class="text-link" href="interior-design.html">Explore interior design <span>→</span></a></div>
+        <div class="interiors-image"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" alt="Elegant living room interior design"><span>FORM · FUNCTION · FEELING</span></div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="page-wrap contact-inner">
+        <p class="eyebrow light">LET'S FIND YOUR NEXT SPACE</p>
+        <h2>Have a property in mind?<br><em>Let's talk.</em></h2>
+        <p>Tell us what you're looking for and our team will help you take the next step.</p>
+        <a class="button button-gold" href="https://wa.me/" target="_blank" rel="noopener">Start an enquiry <span>↗</span></a>
+        <small>Contact details and WhatsApp number to be supplied by the client.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-wrap footer-main">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">P</span><span class="brand-name">PAM <b>REALTY 254</b><small>SPACES. LIVING. POSSIBILITIES.</small></span></a>
+      <p>Property · Hospitality · Interiors<br>Nairobi and surrounding areas, Kenya</p>
+      <div class="footer-links"><a href="properties.html">Properties</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+    </div>
+    <div class="page-wrap footer-bottom"><span>© <span id="year"></span> Pam Realty 254. All rights reserved.</span><span>Designed with intention.</span></div>
+  </footer>
+</body>
+</html>

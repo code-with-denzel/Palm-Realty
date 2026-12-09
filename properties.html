@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse short stays, studios, rentals and properties for sale.">
+    <meta name="theme-color" content="#202923">
+    <title>Properties | Pam Realty 254</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+    <div class="announcement">PROPERTY · HOSPITALITY · INTERIORS <span>Serving Nairobi and surrounding areas</span>
+    </div>
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">P</span><span
+                class="brand-name">PAM <b>REALTY 254</b><small>SPACES. LIVING. POSSIBILITIES.</small></span></a><button
+            class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+        <nav class="main-nav"><a href="index.html">Home</a><a href="properties.html">Properties</a><a
+                href="bnb.html">BnB & Stays</a><a href="interior-design.html">Interiors</a><a
+                href="about.html">About</a><a class="nav-contact" href="contact.html">Get in touch <span>↗</span></a>
+        </nav>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="page-wrap">
+                <div class="crumb">PAM REALTY 254 / THE COLLECTION</div>
+                <p class="eyebrow light">THE COLLECTION</p>
+                <h1>Find a space that feels <em>right.</em></h1>
+                <p>Explore short stays, furnished studios, long-term rentals and properties for sale across Nairobi and
+                    surrounding areas.</p>
+            </div>
+        </section>
+        <section class="page-section">
+            <div class="page-wrap">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">EXPLORE THE COLLECTION</p>
+                        <h2>Spaces worth <em>discovering.</em></h2>
+                    </div>
+                    <p>Use the filters to narrow your search. Contact us for current availability and details.</p>
+                </div>
+                <div class="filter-bar"><select id="catalogType">
+                        <option value="all">All property types</option>
+                        <option value="short-stay">Short stays</option>
+                        <option value="studio">Studios</option>
+                        <option value="for-rent">For rent</option>
+                        <option value="for-sale">For sale</option>
+                    </select><select id="catalogLocation">
+                        <option value="all">All locations</option>
+                        <option value="westlands">Westlands</option>
+                        <option value="kilimani">Kilimani</option>
+                        <option value="ruiru">Ruiru</option>
+                        <option value="karen">Karen</option>
+                        <option value="kileleshwa">Kileleshwa</option>
+                    </select><button class="button button-dark" id="applyFilters">Apply filters ↗</button></div>
+                <div class="catalog-grid" id="catalogGrid">
+                    <article class="catalog-card" data-type="short-stay" data-location="westlands"><a
+                            href="property-details.html"><img
+                                src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85"
+                                alt="Contemporary city residence"></a>
+                        <div class="card-body"><span class="property-tag">SHORT STAY</span>
+                            <h3>Contemporary city residence</h3>
+                            <p>Westlands, Nairobi · 1 bedroom · Furnished · City views</p>
+                            <div class="property-bottom"><span class="price">Enquire for details</span><a
+                                    href="property-details.html">↗</a></div>
+                        </div>
+                    </article>
+                    <article class="catalog-card" data-type="studio" data-location="kilimani"><a
+                            href="property-details.html"><img
+                                src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85"
+                                alt="Modern furnished studio"></a>
+                        <div class="card-body"><span class="property-tag">STUDIO</span>
+                            <h3>Modern furnished studio</h3>
+                            <p>Kilimani, Nairobi · Studio · Furnished · Secure parking</p>
+                            <div class="property-bottom"><span class="price">Enquire for details</span><a
+                                    href="property-details.html">↗</a></div>
+                        </div>
+                    </article>
+                    <article class="catalog-card" data-type="for-rent" data-location="ruiru"><a
+                            href="property-details.html"><img
+                                src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=85"
+                                alt="Quiet family home"></a>
+                        <div class="card-body"><span class="property-tag">FOR RENT</span>
+                            <h3>Quiet family home</h3>
+                            <p>Ruiru, Kiambu · 3 bedrooms · Garden · Parking</p>
+                            <div class="property-bottom"><span class="price">Enquire for details</span><a
+                                    href="property-details.html">↗</a></div>
+                        </div>
+                    </article>
+                    <article class="catalog-card" data-type="for-sale" data-location="karen"><a
+                            href="property-details.html"><img
+                                src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1000&q=85"
+                                alt="Architectural family residence"></a>
+                        <div class="card-body"><span class="property-tag">FOR SALE</span>
+                            <h3>Architectural family residence</h3>
+                            <p>Karen, Nairobi · 4 bedrooms · Ensuite · Garden</p>
+                            <div class="property-bottom"><span class="price">Enquire for details</span><a
+                                    href="property-details.html">↗</a></div>
+                        </div>
+                    </article>
+                    <article class="catalog-card" data-type="short-stay" data-location="kileleshwa"><a
+                            href="property-details.html"><img
+                                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85"
+                                alt="Warm and welcoming apartment"></a>
+                        <div class="card-body"><span class="property-tag">SHORT STAY</span>
+                            <h3>Warm and welcoming apartment</h3>
+                            <p>Kileleshwa, Nairobi · 2 bedrooms · Furnished · Balcony</p>
+                            <div class="property-bottom"><span class="price">Enquire for details</span><a
+                                    href="property-details.html">↗</a></div>
+                        </div>
+                    </article>
+                    <article class="catalog-card" data-type="for-rent" data-location="kiambu road"><a
+                            href="property-details.html"><img
+                                src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=85"
+                                alt="Contemporary townhouse"></a>
+                        <div class="card-body"><span class="property-tag">FOR RENT</span>
+                            <h3>Contemporary townhouse</h3>
+                            <p>Kiambu Road, Nairobi · 3 bedrooms · Modern kitchen · Parking</p>
+                            <div class="property-bottom"><span class="price">Enquire for details</span><a
+                                    href="property-details.html">↗</a></div>
+                        </div>
+                    </article>
+                </div>
+                <p class="notice">Illustrative listings only. These are sample cards to demonstrate the catalogue
+                    layout, not verified properties or confirmed availability. Real inventory, prices and photos will be
+                    added once supplied by the client.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="page-wrap footer-main"><a class="brand footer-brand" href="index.html"><span
+                    class="brand-mark">P</span><span class="brand-name">PAM <b>REALTY 254</b><small>SPACES. LIVING.
+                        POSSIBILITIES.</small></span></a>
+            <p>Property · Hospitality · Interiors<br>Nairobi and surrounding areas, Kenya</p>
+            <div class="footer-links"><a href="properties.html">Properties</a><a
+                    href="property-management.html">Management</a><a href="contact.html">Contact</a></div>
+        </div>
+        <div class="page-wrap footer-bottom"><span>© <span id="year"></span> Pam Realty 254. All rights
+                reserved.</span><span>Designed with intention.</span></div>
+    </footer>
+</body>
+
+</html>
