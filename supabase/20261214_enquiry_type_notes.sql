@@ -1,0 +1,7 @@
+-- Pam Realty enquiry category note
+-- The current frontend maps service requests to the existing enquiry_type values:
+-- rental, sale, interior_design, property_management, and general.
+-- The exact selected service (including tour_travel, airport_transfer, and local_transport)
+-- is saved at the beginning of enquiries.message so the team can identify the request.
+-- This avoids altering an existing enum/check constraint until its exact database definition
+-- has been inspected. A dedicated service_category column can be added in a later migration.

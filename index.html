@@ -3,22 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Pam Realty 254 — property, hospitality and interiors in Nairobi and surrounding areas.">
+  <meta name="description" content="Pam Realty — property, hospitality and interiors in Nairobi and surrounding areas.">
   <meta name="theme-color" content="#202923">
-  <title>Pam Realty 254 | Spaces. Living. Possibilities.</title>
+  <title>Pam Realty | Spaces. Living. Possibilities.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="js/supabase.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
 <body>
   <div class="announcement">PROPERTY · HOSPITALITY · INTERIORS <span>Serving Nairobi and surrounding areas</span></div>
 
   <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Pam Realty 254 home">
+    <a class="brand" href="index.html" aria-label="Pam Realty home">
       <span class="brand-mark">P</span>
-      <span class="brand-name">PAM <b>REALTY 254</b><small>SPACES. LIVING. POSSIBILITIES.</small></span>
+      <span class="brand-name">PAM <b>REALTY</b><small>SPACES. LIVING. POSSIBILITIES.</small></span>
     </a>
 
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
@@ -42,7 +44,7 @@
       <div class="hero-content page-wrap">
         <p class="eyebrow light">A MORE CONSIDERED WAY TO FIND YOUR SPACE</p>
         <h1>Find a place<br>to <em>belong.</em></h1>
-        <p class="hero-copy">Exceptional spaces, considered living and property solutions — thoughtfully brought together by Pam Realty 254.</p>
+        <p class="hero-copy">Exceptional spaces, considered living and property solutions — thoughtfully brought together by Pam Realty.</p>
         <div class="hero-actions">
           <a class="button button-gold" href="#discover">Explore properties <span>↗</span></a>
           <a class="text-link light-link" href="#services">Discover what we do <span>→</span></a>
@@ -83,7 +85,7 @@
       <div class="page-wrap">
         <div class="section-heading">
           <div><p class="eyebrow">WHAT WE DO</p><h2>Property, with a <em>personal touch.</em></h2></div>
-          <p>One considered destination for finding, experiencing and managing property.</p>
+          <p>A considered destination for property, stays, travel experiences and transport arrangements.</p>
         </div>
         <div class="service-grid">
           <a class="service-card service-large" href="bnb.html">
@@ -109,6 +111,14 @@
           <a class="service-card" href="property-management.html">
             <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Beautifully maintained modern home">
             <span class="service-number">06 / MANAGEMENT</span><span class="service-info"><b>Property management</b><i>Work with us ↗</i></span>
+          </a>
+          <a class="service-card" href="tours-travel.html">
+            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=85" alt="Kenyan safari landscape and wildlife">
+            <span class="service-number">07 / EXPERIENCES</span><span class="service-info"><b>Tours & travel</b><i>Explore experiences ↗</i></span>
+          </a>
+          <a class="service-card service-wide" href="airport-transfers.html">
+            <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1100&q=85" alt="Comfortable passenger vehicle on the road">
+            <span class="service-number">08 / TRANSPORT</span><span class="service-info"><b>Airport transfers & local transport</b><i>Request a transfer ↗</i></span>
           </a>
         </div>
       </div>
@@ -171,11 +181,14 @@
 
   <footer class="site-footer">
     <div class="page-wrap footer-main">
-      <a class="brand footer-brand" href="index.html"><span class="brand-mark">P</span><span class="brand-name">PAM <b>REALTY 254</b><small>SPACES. LIVING. POSSIBILITIES.</small></span></a>
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">P</span><span class="brand-name">PAM <b>REALTY</b><small>SPACES. LIVING. POSSIBILITIES.</small></span></a>
       <p>Property · Hospitality · Interiors<br>Nairobi and surrounding areas, Kenya</p>
       <div class="footer-links"><a href="properties.html">Properties</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
     </div>
-    <div class="page-wrap footer-bottom"><span>© <span id="year"></span> Pam Realty 254. All rights reserved.</span><span>Designed with intention.</span></div>
+    <div class="page-wrap footer-bottom"><span>© <span id="year"></span> Pam Realty. All rights reserved.</span><span>Designed with intention.</span></div>
   </footer>
+
+  
+
 </body>
 </html>

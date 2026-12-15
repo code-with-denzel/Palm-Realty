@@ -1,4 +1,4 @@
-// PAM REALTY 254 — homepage interactions
+// PAM REALTY — homepage interactions
 (() => {
   const menuButton = document.querySelector(".menu-toggle");
   const navigation = document.querySelector(".main-nav");
@@ -76,6 +76,46 @@ const enquiryForm = document.getElementById("enquiryForm");
 if (enquiryForm) {
   const requestedService = new URLSearchParams(location.search).get("service");
   const serviceSelect = document.getElementById("serviceSelect");
-  if (requestedService && serviceSelect) { const option = [...serviceSelect.options].find(o => o.value.toLowerCase().replaceAll(" ", "-") === requestedService.toLowerCase()); if (option) serviceSelect.value = option.value; }
-  enquiryForm.addEventListener("submit", e => { e.preventDefault(); const data = new FormData(enquiryForm); const message = `Pam Realty 254 enquiry\nName: ${data.get("name")}\nEmail: ${data.get("email")}\nPhone: ${data.get("phone")}\nInterest: ${data.get("service")}\nMessage: ${data.get("message")}`; const feedback = document.getElementById("formFeedback"); feedback.textContent = "Your enquiry details are ready. A live submission channel still needs to be connected before launch."; const url = `mailto:?subject=${encodeURIComponent("Pam Realty 254 enquiry")}&body=${encodeURIComponent(message)}`; const link = document.createElement("a"); link.href = url; link.textContent = "Open your email app to send this enquiry ↗"; link.className = "text-link"; feedback.appendChild(document.createElement("br")); feedback.appendChild(link); });
+  if (requestedService && serviceSelect) { const option = [...serviceSelect.options].find(o => o.textContent.trim().toLowerCase() === requestedService.trim().toLowerCase() || o.value.toLowerCase().replaceAll(" ", "-") === requestedService.toLowerCase()); if (option) serviceSelect.value = option.value; }
+  enquiryForm.addEventListener("submit", async e => {
+    e.preventDefault();
+    const feedback = document.getElementById("formFeedback");
+    const submitButton = enquiryForm.querySelector('button[type="submit"]');
+    const data = new FormData(enquiryForm);
+    const service = String(data.get("service") || "General enquiry");
+    const typeMap = {
+      "Short stay / BnB": "rental",
+      "Studio": "rental",
+      "Long-term rental": "rental",
+      "Property for sale": "sale",
+      "Interior design": "interior_design",
+      "Property management": "property_management"
+    };
+    // Travel services are temporarily stored as general enquiries; the exact service is
+    // preserved in the message until the database's enquiry categories are expanded.
+    const enquiryType = typeMap[service] || "general";
+    const message = `Service requested: ${service}\n\n${String(data.get("message") || "").trim()}`;
+    if (!window.supabaseClient) {
+      feedback.textContent = "The enquiry service is unavailable right now. Please try again later.";
+      return;
+    }
+    submitButton.disabled = true;
+    feedback.textContent = "Submitting your enquiry…";
+    const { error } = await window.supabaseClient.from("enquiries").insert({
+      full_name: String(data.get("name") || "").trim(),
+      email: String(data.get("email") || "").trim(),
+      phone: String(data.get("phone") || "").trim() || null,
+      enquiry_type: enquiryType,
+      message,
+      status: "new"
+    });
+    submitButton.disabled = false;
+    if (error) {
+      console.error("Pam Realty enquiry submission failed:", error);
+      feedback.textContent = "We couldn't submit your enquiry. Please check your details and try again.";
+      return;
+    }
+    enquiryForm.reset();
+    feedback.textContent = "Thank you. Your enquiry has been received. The Pam Realty team will follow up to confirm the next steps.";
+  });
 }

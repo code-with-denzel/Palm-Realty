@@ -1,28 +1,23 @@
-# Pam Realty 254 — Admin Dashboard
+# Pam Realty Admin Dashboard
 
-This is a frontend-only admin dashboard prototype that matches the Modern Luxury theme.
+The admin dashboard uses Supabase Auth and the existing `profiles`, `properties`, `bookings`, `enquiries`, and `payments` tables.
 
-## Run it
-Open `admin.html` in a browser, or serve this folder using VS Code Live Server.
+## Access
+1. Open `admin/admin.html` from the extracted project folder (or use your local web server).
+2. Sign in with the email and password of the Supabase Auth user that has `profiles.role = 'admin'`.
+3. Only users with the admin role can view the dashboard data. Other signed-in users are signed out and denied access.
 
-## Included
-- Overview and sample KPI cards
-- Property listing management preview, search and filters
-- Booking table with temporary status updates
-- Enquiry tracking with temporary status updates
-- Customer directory
-- Payment records preview
-- Interior project overview
-- Reports with CSV export
-- Business settings preview
-- Responsive sidebar and mobile layout
+## Connected features
+- Live property list and property status updates.
+- Add property as a draft.
+- Live customer enquiries and status updates (`new`, `contacted`, `closed`).
+- Live bookings and status updates.
+- Live payment records and CSV exports.
+- Dashboard counts and recent booking/enquiry activity.
 
-## Important
-All data is demonstration data stored in browser JavaScript. It is not connected to Supabase, authentication, a payment provider, or the public website. Changes are temporary and reset on refresh. Do not use this prototype to manage real customer information or confirm payments.
-
-## Next integration stage
-1. Supabase schema for properties, bookings, customers, enquiries, payments and interior projects.
-2. Supabase Auth with admin roles and Row Level Security.
-3. Cloudflare Worker endpoints for secure operations.
-4. Verified payment webhooks and database-level booking conflict protection.
-5. Connect dashboard forms and tables to live records.
+## Notes
+- The browser uses the Supabase publishable key in `../js/supabase.js`. Never put a Supabase secret/service-role key in frontend code.
+- The public enquiry form inserts into `public.enquiries`. It stores the chosen service name in the message while the database category structure is kept compatible with the existing schema.
+- Customer account directory, payment verification, business settings, interior project tracking, and advanced reporting are not implemented yet.
+- Review and run `supabase/20261214_secure_profile_role_updates.sql` in the Supabase SQL Editor before allowing customer profile updates. It removes table-wide profile UPDATE permission and only grants updates to `full_name` and `phone`.
+- Do not use client-side status changes as proof that a payment was received. Payment confirmation must be verified server-side by a trusted payment integration.
