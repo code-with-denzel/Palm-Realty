@@ -1,120 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="View property information and enquire about availability.">
+    <meta name="description" content="View published property details and enquire about availability.">
     <meta name="theme-color" content="#202923">
     <title>Property details | Pam Realty</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
-
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    <script src="js/supabase.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+    <script src="js/supabase.js" defer></script>
     <script src="js/app.js" defer></script>
 </head>
 
 <body>
-    <div class="announcement">
-        PROPERTY · HOSPITALITY · INTERIORS
-        <span>Serving Nairobi and surrounding areas</span>
+    <div class="announcement">PROPERTY · HOSPITALITY · INTERIORS <span>Serving Nairobi and surrounding areas</span>
     </div>
-
-    <header class="site-header">
-        <a class="brand" href="index.html">
-            <span class="brand-mark">P</span>
-            <span class="brand-name">PAM <b>REALTY</b><small>SPACES. LIVING. POSSIBILITIES.</small></span>
-        </a>
-        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
-            <span></span><span></span>
-        </button>
-        <nav class="main-nav">
-            <a href="index.html">Home</a>
-            <a href="properties.html">Properties</a>
-            <a href="bnb.html">BnB & Stays</a>
-            <a href="tours-travel.html">Tours & Travel</a>
-            <a href="airport-transfers.html">Transport</a>
-            <a href="interior-design.html">Interiors</a>
-            <a href="about.html">About</a>
-            <a class="nav-contact" href="contact.html">Get in touch <span>↗</span></a>
-        </nav>
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">P</span><span
+                class="brand-name">PAM <b>REALTY</b><small>SPACES. LIVING. POSSIBILITIES.</small></span></a><button type="button"
+            class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+        <nav class="main-nav"><a href="index.html">Home</a><a href="properties.html">Properties</a><a href="bnb.html">BnB & Stays</a><a href="tours-travel.html">Tours & Travel</a><a href="airport-transfers.html">Transport</a><a href="interior-design.html">Interiors</a><a href="about.html">About</a><a class="nav-contact" href="contact.html">Get in touch <span>↗</span></a></nav>
     </header>
-
     <main>
         <section class="page-hero">
             <div class="page-wrap">
                 <div class="crumb">PAM REALTY / PROPERTY DETAILS</div>
                 <p class="eyebrow light">PROPERTY DETAILS</p>
                 <h1>A closer look at your <em>next space.</em></h1>
-                <p>Explore the details, then get in touch to confirm availability and arrange your next step.</p>
+                <p>Explore the details, then get in touch to confirm availability, pricing and arrange your next step.
+                </p>
             </div>
         </section>
-
         <section class="page-section">
-            <div class="page-wrap detail-layout" id="propertyDetails">
-
-                <div class="detail-main">
-                    <img id="detailMainImage"
-                        src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1500&q=85"
-                        alt="Property">
-
-                    <p class="eyebrow" style="margin-top:28px">PROPERTY OVERVIEW</p>
-                    <h2 id="detailTitle" class="page-section h2">Loading property...</h2>
-                    <p id="detailDescription">Property information will appear here.</p>
-
-                    <div class="gallery-grid" id="detailGallery"></div>
-
-                    <h2 style="font:32px var(--serif);margin-top:30px">Features & amenities</h2>
-                    <p id="detailAmenities">Loading amenities...</p>
-                </div>
-
-                <aside class="detail-panel">
-                    <span class="property-tag" id="detailType">PROPERTY</span>
-                    <h2 id="panelTitle">Loading property...</h2>
-                    <p id="detailLocation">Location</p>
-
-                    <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
-
-                    <p id="detailSpecifications">Property specifications</p>
-                    <h3 id="detailPrice" style="font:23px var(--serif)">Enquire for rates</h3>
-
-                    <a class="button button-dark" id="propertyEnquiry" href="contact.html">
-                        Enquire about this property ↗
-                    </a>
-
-                    <p class="form-note">
-                        Availability and rates are confirmed directly by the Pam Realty team.
-                    </p>
-                </aside>
-
-            </div>
-
-            <div class="page-wrap" id="detailMessage" hidden>
-                <p>We couldn't find this property. Please return to the properties page.</p>
-                <a class="button button-dark" href="properties.html">Browse properties</a>
+            <div class="page-wrap" id="propertyDetail" aria-live="polite">
+                <div class="empty-state" role="status">Loading property details…</div>
             </div>
         </section>
     </main>
-
     <footer class="site-footer">
-        <div class="page-wrap footer-main">
-            <a class="brand footer-brand" href="index.html">
-                <span class="brand-mark">P</span>
-                <span class="brand-name">PAM <b>REALTY</b><small>SPACES. LIVING. POSSIBILITIES.</small></span>
-            </a>
+        <div class="page-wrap footer-main"><a class="brand footer-brand" href="index.html"><span
+                    class="brand-mark">P</span><span class="brand-name">PAM <b>REALTY</b><small>SPACES. LIVING.
+                        POSSIBILITIES.</small></span></a>
             <p>Property · Hospitality · Interiors<br>Nairobi and surrounding areas, Kenya</p>
-            <div class="footer-links">
-                <a href="properties.html">Properties</a>
-                <a href="property-management.html">Management</a>
-                <a href="contact.html">Contact</a>
-            </div>
+            <div class="footer-links"><a href="properties.html">Properties</a><a
+                    href="property-management.html">Management</a><a href="contact.html">Contact</a></div>
         </div>
-        <div class="page-wrap footer-bottom">
-            <span>© <span id="year"></span> Pam Realty. All rights reserved.</span>
-            <span>Designed with intention.</span>
-        </div>
+        <div class="page-wrap footer-bottom"><span>© <span id="year"></span> Pam Realty. All rights
+                reserved.</span><span>Designed with intention.</span></div>
     </footer>
 </body>
+
 </html>

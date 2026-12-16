@@ -1,23 +1,30 @@
 # Pam Realty Admin Dashboard
 
-The admin dashboard uses Supabase Auth and the existing `profiles`, `properties`, `bookings`, `enquiries`, and `payments` tables.
+The dashboard uses Supabase Auth and the existing `profiles`, `properties`, `property_images`, `bookings`, `enquiries` and `payments` tables.
 
 ## Access
-1. Open `admin/admin.html` from the extracted project folder (or use your local web server).
-2. Sign in with the email and password of the Supabase Auth user that has `profiles.role = 'admin'`.
-3. Only users with the admin role can view the dashboard data. Other signed-in users are signed out and denied access.
+1. Open `admin/admin.html` through the site's web server.
+2. Sign in with the email and password of a Supabase Auth user whose `public.profiles.role` is `admin`.
+3. Accounts without the administrator role are signed out and denied dashboard access.
 
 ## Connected features
-- Live property list and property status updates.
-- Add property as a draft.
-- Live customer enquiries and status updates (`new`, `contacted`, `closed`).
-- Live bookings and status updates.
-- Live payment records and CSV exports.
-- Dashboard counts and recent booking/enquiry activity.
+- View, search, edit and publish/archive property records.
+- Add properties as drafts and upload JPG, PNG or WebP images to Supabase Storage.
+- View and update enquiry statuses (`new`, `contacted`, `closed`).
+- View and update booking statuses.
+- View payment records and export bookings/payments to CSV.
+- View dashboard counts and recent booking/enquiry activity.
 
-## Notes
-- The browser uses the Supabase publishable key in `../js/supabase.js`. Never put a Supabase secret/service-role key in frontend code.
-- The public enquiry form inserts into `public.enquiries`. It stores the chosen service name in the message while the database category structure is kept compatible with the existing schema.
-- Customer account directory, payment verification, business settings, interior project tracking, and advanced reporting are not implemented yet.
-- Review and run `supabase/20261214_secure_profile_role_updates.sql` in the Supabase SQL Editor before allowing customer profile updates. It removes table-wide profile UPDATE permission and only grants updates to `full_name` and `phone`.
-- Do not use client-side status changes as proof that a payment was received. Payment confirmation must be verified server-side by a trusted payment integration.
+## Not connected yet
+- Customer account directory.
+- M-Pesa/card payment initiation and trusted payment verification.
+- Saving business settings or inviting administrators from the dashboard.
+- Separate interior design project tracking.
+- Advanced financial and occupancy analytics.
+- Public customer booking creation and payment checkout.
+
+## Security notes
+- The browser uses the Supabase publishable key in `../js/supabase.js`. Never place a secret/service-role key in frontend code.
+- The dashboard's profile-role check is an additional UI gate, not a replacement for Row Level Security. Verify RLS policies for every table and Storage bucket before launch.
+- Do not treat a client-side booking status change or a payment row as proof that money was received. Payment confirmation must come from a trusted server-side integration or verified manual process.
+- Public enquiry inserts use the existing `public.enquiries` schema. The chosen service is retained in the message while the database category remains compatible with the current constraint.

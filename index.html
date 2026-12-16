@@ -23,14 +23,13 @@
       <span class="brand-name">PAM <b>REALTY</b><small>SPACES. LIVING. POSSIBILITIES.</small></span>
     </a>
 
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+    <button type="button" class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
       <span></span><span></span>
     </button>
 
     <nav class="main-nav" aria-label="Main navigation">
       <a class="active" href="index.html">Home</a>
       <a href="properties.html">Properties</a>
-      <a href="booking.html">Book a Stay</a>
       <a href="#services">Our Services</a>
       <a href="#interiors">Interiors</a>
       <a href="#about">About</a>
@@ -131,27 +130,9 @@
           <div><p class="eyebrow">A FEW PLACES TO INSPIRE YOU</p><h2>Featured <em>properties.</em></h2></div>
           <a class="text-link" href="properties.html">View all properties <span>→</span></a>
         </div>
-        <div class="property-grid">
-          <article class="property-card">
-            <a class="property-image" href="property-details.html"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Bright contemporary apartment"><span class="property-tag">SHORT STAY</span></a>
-            <div class="property-meta"><span>Nairobi · Westlands</span><span>01 / 03</span></div>
-            <h3>Contemporary city residence</h3><p class="property-detail">1 bedroom · Furnished · City views</p>
-            <div class="property-bottom"><span class="price">Enquire for rates</span><a href="#contact" aria-label="Enquire about contemporary city residence">↗</a></div>
-          </article>
-          <article class="property-card">
-            <a class="property-image" href="property-details.html"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=85" alt="Minimalist modern home interior"><span class="property-tag">FOR RENT</span></a>
-            <div class="property-meta"><span>Kiambu · Ruiru</span><span>02 / 03</span></div>
-            <h3>Quiet modern family home</h3><p class="property-detail">3 bedrooms · Garden · Parking</p>
-            <div class="property-bottom"><span class="price">Enquire for price</span><a href="#contact" aria-label="Enquire about quiet modern family home">↗</a></div>
-          </article>
-          <article class="property-card">
-            <a class="property-image" href="property-details.html"><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1000&q=85" alt="Modern detached house exterior"><span class="property-tag">FOR SALE</span></a>
-            <div class="property-meta"><span>Nairobi · Karen</span><span>03 / 03</span></div>
-            <h3>Modern architectural residence</h3><p class="property-detail">4 bedrooms · Ensuite · Landscaped grounds</p>
-            <div class="property-bottom"><span class="price">Enquire for price</span><a href="#contact" aria-label="Enquire about modern architectural residence">↗</a></div>
-          </article>
+        <div class="property-grid" id="featuredProperties" aria-live="polite">
+          <div class="empty-state" role="status">Loading featured properties…</div>
         </div>
-        <p class="demo-note">Visual concept only: property examples, locations and descriptions are placeholders, not confirmed listings.</p>
       </div>
     </section>
 
@@ -174,8 +155,8 @@
         <p class="eyebrow light">LET'S FIND YOUR NEXT SPACE</p>
         <h2>Have a property in mind?<br><em>Let's talk.</em></h2>
         <p>Tell us what you're looking for and our team will help you take the next step.</p>
-        <a class="button button-gold" href="https://wa.me/" target="_blank" rel="noopener">Start an enquiry <span>↗</span></a>
-        <small>Contact details and WhatsApp number to be supplied by the client.</small>
+        <a class="button button-gold" href="contact.html">Start an enquiry <span>↗</span></a>
+        <small>Send the team your requirements and preferred contact details.</small>
       </div>
     </section>
   </main>
