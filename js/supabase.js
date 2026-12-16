@@ -1,4 +1,3 @@
-
 // PAM REALTY - SUPABASE CONNECTION
 
 const SUPABASE_URL = "https://rflhgvdlpkujnulifxhm.supabase.co";

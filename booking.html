@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your stay with Pam Realty.">
+    <meta name="theme-color" content="#202923">
+    <title>Book a Stay | Pam Realty</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+    <div class="announcement">
+        PROPERTY · HOSPITALITY · INTERIORS
+        <span>Serving Nairobi and surrounding areas</span>
+    </div>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">P</span>
+            <span class="brand-name">PAM <b>REALTY</b><small>SPACES. LIVING. POSSIBILITIES.</small></span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span>
+        </button>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="properties.html">Properties</a>
+            <a href="bnb.html">BnB & Stays</a>
+            <a href="tours-travel.html">Tours & Travel</a>
+            <a href="airport-transfers.html">Transport</a>
+            <a href="interior-design.html">Interiors</a>
+            <a href="about.html">About</a>
+            <a class="nav-contact" href="contact.html">Get in touch <span>↗</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-wrap">
+                <div class="crumb">PAM REALTY / BOOKINGS</div>
+                <p class="eyebrow light">RESERVATIONS</p>
+                <h1>Your next stay starts <em>here.</em></h1>
+                <p>Choose your property, select your dates and send your booking request.</p>
+            </div>
+        </section>
+
+        <section class="page-section">
+            <div class="page-wrap">
+                <div class="detail-layout">
+
+                    <div class="detail-main">
+                        <p class="eyebrow">BOOKING DETAILS</p>
+                        <h2 class="page-section h2">Plan your stay.</h2>
+                        <p>Submit your details below. Our team will contact you to confirm availability and your reservation.</p>
+
+                        <form id="bookingForm">
+
+                            <div class="form-group">
+                                <label for="bookingProperty">Select property</label>
+                                <select id="bookingProperty" name="property_id" required>
+                                    <option value="">Loading available properties...</option>
+                                </select>
+                            </div>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="guestName">Full name</label>
+                                    <input type="text" id="guestName" name="guest_name" autocomplete="name" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="guestEmail">Email address</label>
+                                    <input type="email" id="guestEmail" name="guest_email" autocomplete="email" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="guestPhone">Phone number</label>
+                                <input type="tel" id="guestPhone" name="guest_phone" autocomplete="tel" placeholder="+254..." required>
+                            </div>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="checkIn">Check-in</label>
+                                    <input type="date" id="checkIn" name="check_in" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="checkOut">Check-out</label>
+                                    <input type="date" id="checkOut" name="check_out" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="guestCount">Number of guests</label>
+                                <input type="number" id="guestCount" name="guests" min="1" value="1" required>
+                            </div>
+
+                            <div class="detail-panel">
+                                <p class="eyebrow">ESTIMATED TOTAL</p>
+                                <h2 id="bookingTotal">Select a property and dates</h2>
+                                <p class="form-note">The final amount and availability will be confirmed by Pam Realty.</p>
+                            </div>
+
+                            <button type="submit" class="button button-dark" id="bookingSubmit">
+                                Submit booking request ↗
+                            </button>
+
+                            <p id="bookingFeedback" class="form-note" aria-live="polite"></p>
+                        </form>
+                    </div>
+
+                    <aside class="detail-panel">
+                        <span class="property-tag">BOOKING INFORMATION</span>
+                        <h2>What happens next?</h2>
+                        <p>01 · Submit your booking request.</p>
+                        <p>02 · Our team checks property availability.</p>
+                        <p>03 · We contact you with confirmation and payment details.</p>
+                        <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+                        <p class="form-note">Submitting a request does not automatically confirm a reservation.</p>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="page-wrap footer-main">
+            <a class="brand footer-brand" href="index.html">
+                <span class="brand-mark">P</span>
+                <span class="brand-name">PAM <b>REALTY</b><small>SPACES. LIVING. POSSIBILITIES.</small></span>
+            </a>
+            <p>Property · Hospitality · Interiors<br>Nairobi and surrounding areas, Kenya</p>
+            <div class="footer-links">
+                <a href="properties.html">Properties</a>
+                <a href="property-management.html">Management</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+
+        <div class="page-wrap footer-bottom">
+            <span>© <span id="year"></span> Pam Realty. All rights reserved.</span>
+            <span>Designed with intention.</span>
+        </div>
+    </footer>
+</body>
+</html>
