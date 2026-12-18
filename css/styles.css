@@ -1279,3 +1279,113 @@ h2 {
     transition-duration: .01ms !important;
   }
 }
+
+
+/* Homepage contact details */
+.contact-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 34px auto 25px;
+}
+
+.contact-method {
+  min-width: 245px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px 19px;
+  border: 1px solid rgba(213, 195, 163, .38);
+  background: rgba(255, 255, 255, .045);
+  color: #f7f4ed;
+  text-align: left;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.contact-method:hover {
+  background: rgba(213, 195, 163, .12);
+  border-color: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+.contact-method-icon {
+  width: 39px;
+  height: 39px;
+  flex: 0 0 39px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(213, 195, 163, .55);
+  border-radius: 50%;
+  color: var(--gold-light);
+  font-size: 19px;
+}
+
+.contact-method-copy {
+  display: grid;
+  gap: 5px;
+}
+
+.contact-method-copy small,
+.footer-contact small {
+  color: #b9bdb5;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.35px;
+}
+
+.contact-method-copy strong {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .25px;
+}
+
+.contact-method-arrow {
+  margin-left: auto;
+  color: var(--gold-light);
+  font-size: 17px;
+}
+
+.contact-method-whatsapp .contact-method-icon {
+  color: #c8d8bd;
+  border-color: rgba(200, 216, 189, .5);
+}
+
+.contact-enquiry-button {
+  margin-top: 4px;
+}
+
+.footer-contact {
+  display: grid;
+  gap: 8px;
+  min-width: 145px;
+  font-size: 10px;
+}
+
+.footer-contact a {
+  color: #e9e6df;
+  transition: color .2s ease;
+}
+
+.footer-contact a:hover {
+  color: var(--gold-light);
+}
+
+@media (max-width: 700px) {
+  .contact-actions {
+    align-items: stretch;
+    flex-direction: column;
+    max-width: 360px;
+    margin-top: 28px;
+  }
+
+  .contact-method {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .footer-contact {
+    padding-top: 4px;
+  }
+}
